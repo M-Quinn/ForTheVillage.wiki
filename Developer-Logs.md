@@ -1,6 +1,4 @@
-<h1>Dev Logs</h1>
-
-<h2>2025-03-10</h2>
+<h1>2025-03-10</h1>
 <p>So today was just about getting this idea down on paper.</p>
 <p>I'm thinking of having the Villagers use the state pattern with the facade pattern to just make it smoother. But I was thinking about these states</p>
 <ul>
