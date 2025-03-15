@@ -1,3 +1,6 @@
+<h1>2025-03-15</h1>
+<p>Thought more over how to handle the resource generation amongst multiple villages. I looked into spatial partitioning and think going with a simple grid simple would probably just be best. So I'm going to change the plan from having the resources spawned randomly to have a grid system like the swipe blocks puzzle algorithm.</p>
+
 <h1>2025-03-14</h1>
 <p>Did some work on setting up all the classes but decided I need to map out my plan a little more before going straight for it.</p>
 <p>The approach I want to go for is a manual dependency injection with deferred initalization strategy. So each class will register themselves, if required, in Awake() and then will pull dependencies in Start(). The singleton GameManager will handle the manual/global DI approach.</p>
