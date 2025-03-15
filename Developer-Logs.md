@@ -1,3 +1,7 @@
+<h1>2025-03-14</h1>
+<p>Did some work on setting up all the classes but decided I need to map out my plan a little more before going straight for it.</p>
+<p>The approach I want to go for is a manual dependency injection with deferred initalization strategy. So each class will register themselves, if required, in Awake() and then will pull dependencies in Start(). The singleton GameManager will handle the manual/global DI approach.</p>
+
 <h1>2025-03-10</h1>
 <p>So today was just about getting this idea down on paper.</p>
 <p>I'm thinking of having the Villagers use the state pattern with the facade pattern to just make it smoother. But I was thinking about these states</p>
