@@ -1,5 +1,12 @@
+<h1>2025-03-17</h1>
+<p>I'm actually writing this on the 20th as a cleanup and recap of everything that happened from the 14-17. During that time I was planning out the resource spawning and how each village would be able to find the resource close to them. I had a bunch of perliminary ideas, but I quickly gave into the demon of premature optimization. I wanted to come up with a better plan so I began researching spatial partitioning and grid systems. I thought I had dabbled in tables before but this was a much cooler way of working with it.</p>
+<p>Now my system utilizes a massive grid where objects of multiple types can live inside. This allows us to traverse the map sort of like a massive Assassins Creed map, which is essentially what I did but with rigid borders. So this simplifies each village finding resources in their current block or any other adjacent block.</p>
+<img src="https://github.com/user-attachments/assets/721b7c25-ffd7-45f3-9850-3365b338457f">
+<p>I included OnDraw gizmos for easy viewing. We can see the grid respond to knowing that objects are spawning in it's area and we can see the village in the center's radius of search.</p>
+
 <h1>2025-03-16</h1>
 <p>Today is all about resources and getting a little test going of the spatial partitioning.</p>
+<p>After a bunch of work setting up the spatial partitioning I got everything working well enough.</p>
 
 <h1>2025-03-15</h1>
 <p>Thought more over how to handle the resource generation amongst multiple villages. I looked into spatial partitioning and think going with a simple grid simple would probably just be best. So I'm going to change the plan from having the resources spawned randomly to have a grid system like the swipe blocks puzzle algorithm.</p>
