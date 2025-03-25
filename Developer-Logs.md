@@ -1,3 +1,7 @@
+<h1>2025-03-25</h1>
+<img src="https://github.com/user-attachments/assets/1aab5134-4e84-4ce6-b335-84a3f0104dab">
+<p>This update was about working on the villager states and getting a working test up. There are some weird bugs where the villagers stopped going out after a while. It could be something to do with how the resources are assigned. I also want to maybe cache a listing. I'll have to reorganize how I handle that. But for now the system is working 80% of the time which is good enough. I may even want to revaluate the way the order of the states. Maybe the villagers should come back if the resource is collected by another villager.</p>
+
 <h1>2025-03-17</h1>
 <p>I'm actually writing this on the 20th as a cleanup and recap of everything that happened from the 14-17. During that time I was planning out the resource spawning and how each village would be able to find the resource close to them. I had a bunch of perliminary ideas, but I quickly gave into the demon of premature optimization. I wanted to come up with a better plan so I began researching spatial partitioning and grid systems. I thought I had dabbled in tables before but this was a much cooler way of working with it.</p>
 <p>Now my system utilizes a massive grid where objects of multiple types can live inside. This allows us to traverse the map sort of like a massive Assassins Creed map, which is essentially what I did but with rigid borders. So this simplifies each village finding resources in their current block or any other adjacent block.</p>
